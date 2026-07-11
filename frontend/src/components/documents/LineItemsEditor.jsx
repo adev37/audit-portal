@@ -1,0 +1,3 @@
+import { ExtractionField } from "./ExtractionField";
+export const LineItemsEditor = ({ items = [], currentValues, onCorrect, onEvidence }) => items.length ? <section><h4 className="mb-2 text-sm font-semibold text-slate-900">Line items</h4><div className="space-y-3">{items.map((item, index) => <div key={index} className="grid gap-2 rounded-lg bg-slate-50 p-3 md:grid-cols-2">{Object.entries(item).filter(([key]) => key !== "evidenceReferences").map(([key, field]) => <ExtractionField key={key} label={`${index + 1}. ${key}`} fieldPath={`lineItems.${index}.${key}`} field={field} current={currentValues?.lineItems?.[index]?.[key]} onCorrect={onCorrect} onEvidence={onEvidence} />)}</div>)}</div></section> : null;
+

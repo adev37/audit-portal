@@ -1,0 +1,1 @@
+export const legalNoticeDefinition = { schemaType: "legal_notice", specializedKeys: ["sender", "recipient", "noticeDate", "subject", "responseDeadline", "claims", "amountClaimed", "lawReferences", "requiredAction", "hearingDate"] };

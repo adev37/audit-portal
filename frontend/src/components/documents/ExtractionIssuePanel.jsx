@@ -1,0 +1,2 @@
+export const ExtractionIssuePanel = ({ issues = [] }) => issues.length ? <section className="rounded-lg border border-amber-200 bg-amber-50 p-3"><h4 className="text-sm font-semibold text-amber-900">Validation issues</h4><ul className="mt-2 space-y-1 text-xs text-amber-900">{issues.map((issue, index) => <li key={`${issue.code}-${index}`}><strong>{issue.code}</strong>: {issue.message}</li>)}</ul></section> : null;
+

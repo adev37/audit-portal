@@ -1,0 +1,1 @@
+export const travelReceiptDefinition = { schemaType: "travel_receipt", specializedKeys: ["pickup", "drop", "tripDateTime", "distance", "fare", "toll", "waitingCharge", "vehicleNumber", "driver", "bookingReference", "fuelType", "quantityLitres", "ratePerLitre", "odometer"] };

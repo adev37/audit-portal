@@ -1,0 +1,1 @@
+export const bankStatementDefinition = { schemaType: "bank_statement", specializedKeys: ["accountHolder", "accountNumberMasked", "bankName", "statementStartDate", "statementEndDate", "openingBalance", "closingBalance"] };

@@ -1,0 +1,1 @@
+export const hotelInvoiceDefinition = { schemaType: "hotel_invoice", specializedKeys: ["guestName", "hotelName", "checkIn", "checkOut", "numberOfNights", "roomRatePerNight", "roomCharges", "foodCharges", "laundryCharges", "otherCharges", "bookingReference", "roomNumber"] };

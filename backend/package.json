@@ -1,0 +1,40 @@
+{
+  "name": "ai-audit-report-generator-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI Audit Report Generator",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "node --check src/server.js && node --check src/app.js && node --check src/config/env.js && node --check src/services/documentValidation.service.js && node --check src/services/documentIngestion.service.js && node --check src/services/documentAuthorization.service.js && node --check src/controllers/document.controller.js && node --check src/controllers/financialAudit.controller.js && node --check src/controllers/legalAudit.controller.js && node --check src/scripts/migrateDocumentsV2.js && node --check src/middleware/upload.middleware.js && node --check src/routes/document.routes.js",
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed:dev": "node src/scripts/seedDevelopmentData.js",
+    "migrate:documents-v2": "node src/scripts/migrateDocumentsV2.js",
+    "migrate:ocr-v2": "node src/scripts/migrateLegacyOcrResults.js",
+    "migrate:extractions-v2": "node src/scripts/migrateLegacyExtractionsV2.js",
+    "verify:openrouter-extraction": "node src/scripts/verifyOpenRouterExtraction.js",
+    "test": "node --test \"src/**/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csv-parse": "^6.2.1",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.12.0",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.16.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "^3.1.9"
+  }
+}

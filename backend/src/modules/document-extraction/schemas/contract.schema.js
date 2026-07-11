@@ -1,0 +1,1 @@
+export const contractDefinition = { schemaType: "contract", specializedKeys: ["agreementDate", "effectiveDate", "expiryDate", "jurisdiction", "governingLaw", "paymentObligations", "terminationClause", "renewalClause", "penaltyClause", "confidentialityClause", "signatures", "stampStatus"] };
